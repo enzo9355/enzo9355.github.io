@@ -1,6 +1,6 @@
-# 紅角鎮 / Redfold
+# 劉彥佐 Enzo Liu
 
-劉彥佐（Enzo Liu）的作品集，一座可以走動的紙做小鎮。
+我的作品集，一座可以走動的紙做小鎮。
 
 - 中文：https://enzo9355.github.io/
 - English: https://enzo9355.github.io/en/
